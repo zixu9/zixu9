@@ -8,7 +8,7 @@
 
 ###
 <h5>👨‍💻📚Tech Stack:</h5>
-<table align="left">
+<table align="center">
     <tr>
         <td align="center" width="90">
             <img src="python.svg" width="45" height="45" alt="Java" />
