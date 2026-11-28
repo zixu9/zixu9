@@ -8,7 +8,7 @@
 </div>
 <h5 align="left">🌱 I’m currently learning Python , HTML5 , CSS3 , & MySQL <br>🔭 I’m currently working on learning<br></h5>
 
-<h1> 👨🏻‍💻 &nbsp;A Little Bit About Me!! </h1>
+<h2> 👨🏻‍💻 &nbsp;A Little Bit About Me!! </h2>
 
 ```yaml
 real_name: Atul Utpal
@@ -30,7 +30,7 @@ fields_of_interests:
 hobbies: ["Art", "Football", "Gaming"]
 ```
 
-<h5>👨‍💻📚Tech Stack:</h5>
+<h2>👨‍💻📚Tech Stack:</h2>
 
 <table align="center">
     <tr>
