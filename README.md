@@ -11,7 +11,8 @@
 <h1> 👨🏻‍💻 &nbsp;A Little Bit About Me!! </h1>
 
 ```yaml
-name: Atul Utpal
+real_name: Atul Utpal
+nickname: Zixu
 located_in: Patna, Bihar, India
 current_job: Student
 ```
