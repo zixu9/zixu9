@@ -18,6 +18,15 @@ current_job: Student
 education: [
     "Secondary School at @PM SHRI KENDRIYA VIDYALAYA NO-1 SHIFT-2 KANKARBAGH, PATNA-20"
 ]
+fields_of_interests:
+  [
+    "Web Development",
+    "Data Science",
+    "Machine Learning",
+    "Software Development",
+    "Android",
+    "Database Management"
+  ]
 ```
 
 <h5>👨‍💻📚Tech Stack:</h5>
