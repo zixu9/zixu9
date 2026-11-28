@@ -15,6 +15,9 @@ real_name: Atul Utpal
 nickname: Zixu
 located_in: Patna, Bihar, India
 current_job: Student
+education: [
+    "Secondary School at @PM SHRI KENDRIYA VIDYALAYA NO-1 SHIFT-2 KANKARBAGH, PATNA-20"
+]
 ```
 
 <h5>👨‍💻📚Tech Stack:</h5>
