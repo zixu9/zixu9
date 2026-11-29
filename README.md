@@ -27,7 +27,7 @@ fields_of_interests:
     "Android",
     "Database Management"
   ]
-hobbies: ["Art", "Football", "Gaming"]
+hobbies: ["Art", "Football", "Gaming", "Anime"]
 ```
 
 <h2>👨‍💻📚Tech Stack:</h2>
