@@ -16,7 +16,7 @@ nickname: Zixu
 located_in: Patna, Bihar, India
 current_job: Student
 education: [
-    "Secondary School at @PM SHRI KENDRIYA VIDYALAYA NO-1 SHIFT-2 KANKARBAGH, PATNA-20"
+    "Secondary School at @PM SHRI KENDRIYA VIDYALAYA NO-1 KANKARBAGH, PATNA-20 (SS)"
 ]
 fields_of_interests:
   [
