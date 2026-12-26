@@ -34,37 +34,34 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
 <table align="center">
     <tr>
         <td align="center" width="90">
-            <img src="images/python.svg" width="45" height="45" alt="Java" />
+            <img src="images/python.svg" width="45" height="45"  />
             <br>Python
+        </td>
         <td align="center" width="90">
-            <img src="images/Java.svg" width="45" height="45" alt="Java" />
-            <br>Java
-        <td align="center" width="90">
-            <img src="images/JavaScript.svg" width="45" height="45" alt="Java" />
-            <br>JavaScript
-        <td align="center" width="90">
-            <img src="images/TypeScript.svg" width="45" height="45" alt="Java" />
-            <br>TypeScript
-        <td align="center" width="90">
-            <img src="images/GitHub.svg" width="45" height="45" alt="Java" />
+            <img src="images/GitHub.svg" width="45" height="45"  />
             <br>Github
+            </td>
+        <td align="center" width="90">
+            <img src="images/HTML5.svg" width="45" height="45" />
+            <br>Html5
+        </td>
+        <td align="center" width="90">
+            <img src="images/CSS3.svg" width="45" height="45" />
+            <br>Css3
+        </td>
     </tr>
     <tr>
-            </td>
-        <td align="center" widtth="90">
-            <img src="images/HTML5.svg" width="45" height="45" /><br>Html5
+        <td align="center" width="90">
+            <img src="images/Pandas.svg" width="45" height="45" />
+            <br>Pandas
         </td>
-        <td align="center" widtth="90">
-            <img src="images/CSS3.svg" width="45" height="45" /><br>Css3
+        <td align="center" width="90">
+            <img src="images/NumPy.svg" width="45" height="45" />
+            <br>Numpy
         </td>
-        <td align="center" widtth="90">
-            <img src="images/Pandas.svg" width="45" height="45" /><br>Pandas
-        </td>
-        <td align="center" widtth="90">
-            <img src="images/NumPy.svg" width="45" height="45" /><br>Numpy
-        </td>
-        <td align="center" widtth="90">
-            <img src="images/VSCode.svg" width="45" height="45" /><br>VsCode
+        <td align="center" width="90">
+            <img src="images/VSCode.svg" width="45" height="45" />
+            <br>VsCode
         </td>
     </tr>
 </table>
