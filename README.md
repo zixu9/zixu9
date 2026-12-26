@@ -62,6 +62,9 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
         <td align="center" width="90">
             <img src="images/VSCode.svg" width="45" height="45" />
             <br>VsCode
+        <td align="center" width="90">
+            <img src="acode.svg" width="45" height="45" />
+            <br>Acode
         </td>
     </tr>
 </table>
