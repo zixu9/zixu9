@@ -55,6 +55,9 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
         <td align="center" width="90">
             <img src="images/NumPy.svg" width="45" height="45" />
             <br>Numpy
+        <td align="center" width="90">
+            <img src="images/scipy.svg" width="45" height="45"  />
+            <br>SciPy
         </td>
     </tr>
     <tr>
@@ -65,10 +68,21 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
             <img src="images/VSCode.svg" width="45" height="45" />
             <br>VsCode
         <td align="center" width="90">
-            <img src="acode.svg" width="45" height="45" />
+            <img src="images/acode.svg" width="45" height="45" />
             <br>Acode
-        </td>
-    </tr>
+     </td>
+     </tr>
+     <tr>
+         <td align="center" width="90">
+            <img src="images/claude.svg" width="45" height="45"  />
+            <br>Claude
+         <td align="center" width="90">
+            <img src="images/claude-code.svg" width="45" height="45"  />
+            <br>Claude-Code
+         <td align="center" width="90">
+            <img src="images/chatgpt.svg" width="45" height="45"  />
+            <br>ChatGPT
+     </tr>
 </table>
 
 ###
