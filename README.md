@@ -89,6 +89,6 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
 <h2> You can  reach me via social media:-</h2>
 <p>
 <a href="https://www.linkedin.com/in/atul-utpal-937a87452"><img src="images/linkedin.svg" height=30></a> 
-<a href="https://www.instagram.com/zixu.at9/"><img src="images/instagram" height=30></a>   
+<a href="https://www.instagram.com/zixu.at9/"><img src="images/instagram.svg" height=30></a>   
 
 </p>
