@@ -37,9 +37,6 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
             <img src="images/python.svg" width="45" height="45"  />
             <br>Python
         </td>
-        <td align="center" width="90">
-            <img src="images/GitHub.svg" width="45" height="45"  />
-            <br>Github
             </td>
         <td align="center" width="90">
             <img src="images/HTML5.svg" width="45" height="45" />
@@ -59,6 +56,11 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
             <img src="images/NumPy.svg" width="45" height="45" />
             <br>Numpy
         </td>
+    </tr>
+    <tr>
+        <td align="center" width="90">
+            <img src="images/GitHub.svg" width="45" height="45"  />
+            <br>Github
         <td align="center" width="90">
             <img src="images/VSCode.svg" width="45" height="45" />
             <br>VsCode
