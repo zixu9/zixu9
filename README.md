@@ -33,6 +33,9 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
 
 <table align="center">
     <tr>
+        <td align="center" width="150">
+            <h4> Languages: </h4>
+        </td>
         <td align="center" width="90">
             <img src="images/python.svg" width="45" height="45"  />
             <br>Python
@@ -48,6 +51,9 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
         </td>
     </tr>
     <tr>
+        <td align="center" width="150">
+            <h4> Libraries: </h4>
+        </td>
         <td align="center" width="90">
             <img src="images/Pandas.svg" width="45" height="45" />
             <br>Pandas
@@ -61,6 +67,9 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
         </td>
     </tr>
     <tr>
+        <td align="center" width="150">
+            <h4> Platforms: </h4>
+        </td>
         <td align="center" width="90">
             <img src="images/GitHub.svg" width="45" height="45"  />
             <br>Github
@@ -70,9 +79,12 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
         <td align="center" width="90">
             <img src="images/acode.svg" width="45" height="45" />
             <br>Acode
-     </td>
+        </td>
      </tr>
      <tr>
+        <td align="center" width="150">
+            <h4>Languages:</h4>
+        </td>
          <td align="center" width="90">
             <img src="images/claude.svg" width="45" height="45"  />
             <br>Claude
