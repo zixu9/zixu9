@@ -83,7 +83,7 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
      </tr>
      <tr>
         <td align="center" width="150">
-            <h4>Languages:</h4>
+            <h4> ??: </h4>
         </td>
          <td align="center" width="90">
             <img src="images/claude.svg" width="45" height="45"  />
