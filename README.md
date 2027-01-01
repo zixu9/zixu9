@@ -83,17 +83,17 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
      </tr>
      <tr>
         <td align="center" width="150">
-            <h4> ??: </h4>
+            <h4> Gen AI and Dev Tools: </h4>
         </td>
+         <td align="center" width="90">
+            <img src="images/chatgpt.svg" width="45" height="45"  />
+            <br>ChatGPT
          <td align="center" width="90">
             <img src="images/claude.svg" width="45" height="45"  />
             <br>Claude
          <td align="center" width="90">
             <img src="images/claude-code.svg" width="45" height="45"  />
             <br>Claude-Code
-         <td align="center" width="90">
-            <img src="images/chatgpt.svg" width="45" height="45"  />
-            <br>ChatGPT
      </tr>
 </table>
 
@@ -101,6 +101,6 @@ hobbies: ["Art", "Football", "Gaming", "Anime"]
 <h2> You can  reach me via social media:-</h2>
 <p>
 <a href="https://www.linkedin.com/in/atul-utpal-937a87452"><img src="images/linkedin.svg" height=30></a> 
-<a href="https://www.instagram.com/zixu.at9/"><img src="images/instagram.svg" height=30></a>   
+<a href="https://www.instagram.com/zixu.at9/"><img src="images/instagram.svg" height=30></a>  <a href="https://www.github.com/zixu9/"><img src="images/GitHub.svg" height=30></a>   
 
 </p>
